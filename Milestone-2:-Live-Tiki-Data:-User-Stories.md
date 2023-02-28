@@ -1,5 +1,3 @@
-# User Stories
-
 _Initially captured 2023-01-30; updated following analysis call 2023-02-07._
 
 
