@@ -5,7 +5,7 @@ _Initially captured 2023-01-30; updated following analysis call 2023-02-07._
 
 ## Context 1 - single Tiki instance
 
-This context was considered less immediately useful as a requirements starting point; attention is now on [Context 2 - two separate Tiki instances](#context-2-multiple-tiki-instances), Use Case A.
+This context was considered less immediately useful as a requirements starting point; attention is now on [Context 2 - two separate Tiki instances](#context-2---multiple-tiki-instances), Use Case A.
 
 Two or more people are using the same Tiki Tracker instance and desire tighter in-band collaboration within Tiki itself.  The user stories identified consider collaborative editing of Tracker Items in particular.
 
